@@ -8,7 +8,7 @@
 # Runs nginx as an unprivileged user on port 8080, so it needs no root and no
 # extra files — the config lives in this Dockerfile.
 
-FROM docker.io/library/nginx:1.30.7-alpine@sha256:caf4e1e032a20f9c3c5e28fc7f25ffd768ad8677b4975c54193075997b3a97e3
+FROM docker.io/library/nginx:1.30.8-alpine@sha256:8eb04fe3b385090e9aa02961f77398ad09b6bf33ab07f6669a5bb7acce22c0d3
 
 # Apply stable Alpine security fixes released after the pinned base was built.
 RUN apk upgrade --no-cache && apk add --no-cache 'libxml2>=2.13.9-r3'
