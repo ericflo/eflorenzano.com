@@ -11,7 +11,7 @@
 FROM docker.io/library/nginx:1.30.8-alpine@sha256:8eb04fe3b385090e9aa02961f77398ad09b6bf33ab07f6669a5bb7acce22c0d3
 
 # Apply stable Alpine security fixes released after the pinned base was built.
-RUN apk upgrade --no-cache && apk add --no-cache 'libxml2>=2.13.9-r3'
+RUN apk upgrade --no-cache && apk add --no-cache 'libxml2>=2.13.9-r3' 'libcrypto3>=3.5.10-r0' 'libssl3>=3.5.10-r0'
 
 # Replace the stock config wholesale. Everything nginx needs to write goes to
 # /tmp so the whole filesystem can stay read-only under an unprivileged user.
